@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="The Shadow Brokers, Steemit archive">
+  <title>The Shadow Brokers · Steemit archive</title>
+  <desc>Dark terminal-style banner. The hex dump on the right is the first 16 bytes of the SHA-256 of each of the 19 archived posts.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#05080c"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.9"/>
+    </linearGradient>
+    <mask id="m"><rect x="700" y="0" width="580" height="360" fill="url(#fade)"/></mask>
+    <radialGradient id="glow" cx="0.2" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#2ea043" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2ea043" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#fff" opacity="0.025"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1280" height="360" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1280" height="360" fill="url(#bg)"/>
+    <rect width="1280" height="360" fill="url(#glow)"/>
+    <g mask="url(#m)" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#3fb950" xml:space="preserve">
+    <text x="748" y="38.0"><tspan fill="#2ea043">00000000</tspan>  c3 7f 14 76 8a 54 ae bb  94 56 5d fd 8c b9 37 5a</text>
+    <text x="748" y="54.2"><tspan fill="#2ea043">00000010</tspan>  1e ad 34 6b eb 35 40 9d  4c 44 21 e5 f3 94 5a af</text>
+    <text x="748" y="70.4"><tspan fill="#2ea043">00000020</tspan>  6a b8 72 dd 5e 4d b0 29  af 35 3e 69 99 e1 fa 04</text>
+    <text x="748" y="86.6"><tspan fill="#2ea043">00000030</tspan>  ad 90 ca c4 16 9e e0 11  47 32 6b db df ea 6a 19</text>
+    <text x="748" y="102.8"><tspan fill="#2ea043">00000040</tspan>  b8 e4 53 bc 5f f6 37 0a  83 30 22 5d 68 8f 0d c6</text>
+    <text x="748" y="119.0"><tspan fill="#2ea043">00000050</tspan>  91 93 60 98 00 17 76 f3  05 52 21 63 0d cd f7 57</text>
+    <text x="748" y="135.2"><tspan fill="#2ea043">00000060</tspan>  a6 98 b7 f6 44 29 0f 63  68 9a 01 90 38 1f 21 be</text>
+    <text x="748" y="151.4"><tspan fill="#2ea043">00000070</tspan>  5a 14 38 9f f3 57 0f 53  f7 ae 5c 60 a1 2e 6f 3d</text>
+    <text x="748" y="167.6"><tspan fill="#2ea043">00000080</tspan>  d0 ea 19 cf 26 26 00 36  9b 7f 40 64 cd 6b 63 ec</text>
+    <text x="748" y="183.8"><tspan fill="#2ea043">00000090</tspan>  a4 37 55 c5 b4 5f be c1  89 02 e3 47 bd 13 f2 6a</text>
+    <text x="748" y="200.0"><tspan fill="#2ea043">000000a0</tspan>  d2 81 03 ab 97 d9 73 7a  5f 7b b0 81 8e d3 80 27</text>
+    <text x="748" y="216.2"><tspan fill="#2ea043">000000b0</tspan>  96 b6 93 6c a8 b9 69 07  c0 79 8b 52 78 2c f7 03</text>
+    <text x="748" y="232.4"><tspan fill="#2ea043">000000c0</tspan>  29 b9 ab fa a6 a0 92 9d  2e e8 86 3b a8 00 af 33</text>
+    <text x="748" y="248.6"><tspan fill="#2ea043">000000d0</tspan>  f5 d8 ae c6 ad 1f 16 36  39 86 26 b7 d8 cd 16 ee</text>
+    <text x="748" y="264.8"><tspan fill="#2ea043">000000e0</tspan>  ea 7a 05 19 35 8e c2 9b  2a cf 5a 9c bb 9a 4e 9c</text>
+    <text x="748" y="281.0"><tspan fill="#2ea043">000000f0</tspan>  ee cd 6c 0c d6 21 f0 35  98 69 e3 49 19 83 89 c2</text>
+    <text x="748" y="297.2"><tspan fill="#2ea043">00000100</tspan>  34 d0 c2 86 b6 03 7e 9c  46 be 55 b2 97 f8 ed d1</text>
+    <text x="748" y="313.4"><tspan fill="#2ea043">00000110</tspan>  82 9d 03 3b ab cc 0a 73  5a 89 69 de c3 04 14 d8</text>
+    <text x="748" y="329.6"><tspan fill="#2ea043">00000120</tspan>  4c 80 98 49 d3 da 57 c4  c3 8c 16 c1 d7 f6 90 54</text>
+    </g>
+    <rect width="1280" height="360" fill="url(#scan)"/>
+    <g fill="#30363d">
+      <circle cx="40" cy="36" r="6"/>
+      <circle cx="62" cy="36" r="6"/>
+      <circle cx="84" cy="36" r="6"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+      <text x="64" y="132" font-size="17" letter-spacing="4" fill="#3fb950">// STEEMIT ARCHIVE</text>
+      <text x="62" y="196" font-size="50" font-weight="700" letter-spacing="3" fill="#f0f6fc">THE SHADOW BROKERS</text>
+      <text x="64" y="240" font-size="17" fill="#8b949e" xml:space="preserve">19 posts  ·  7 images  ·  9 Apr 2017 → 16 Oct 2017</text>
+      <text x="64" y="304" font-size="15" fill="#6e7681" xml:space="preserve"><tspan fill="#3fb950">$</tspan> cat steemit.com/@theshadowbrokers <tspan fill="#3fb950">█<animate attributeName="fill-opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="14" fill="none" stroke="#30363d"/>
+</svg>
